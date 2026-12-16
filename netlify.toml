@@ -1,0 +1,11 @@
+# Static site: a single self-contained HTML file, no build step needed.
+[build]
+  publish = "."
+  command = ""
+
+# The game lives in tetris_cl_sico_offline.html (there is no index.html),
+# so serve it at the site root.
+[[redirects]]
+  from = "/"
+  to = "/tetris_cl_sico_offline.html"
+  status = 200
